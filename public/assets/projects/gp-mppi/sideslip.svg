@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">Body heading and velocity</title>
+<desc id="desc">Top view of a car. The green velocity arrow points 20.2 degrees left of the dashed brown body heading. The arc marks the observed sideslip angle beta.</desc>
+<g transform="translate(352.00,322.00) rotate(-15.0000) scale(1.000000)">
+<polygon points="0.00,0.00 342.00,-0.00 341.99,-3.01 341.95,-6.02 341.88,-9.03 341.79,-12.04 341.67,-15.05 341.52,-18.06 341.35,-21.06 341.15,-24.07 340.93,-27.07 340.68,-30.07 340.40,-33.07 340.09,-36.07 339.76,-39.06 339.41,-42.05 339.02,-45.04 338.61,-48.02 338.18,-51.00 337.71,-53.97 337.23,-56.94 336.71,-59.91 336.17,-62.87 335.60,-65.83 335.01,-68.78 334.39,-71.73 333.75,-74.67 333.08,-77.61 332.38,-80.54 331.66,-83.46 330.91,-86.38 330.14,-89.29 329.34,-92.19 328.52,-95.08 327.67,-97.97 326.79,-100.85 325.89,-103.73 324.96,-106.59 324.01,-109.45 323.04,-112.30 322.04,-115.14 321.01,-117.97" fill="#DFE3DC" stroke="none" stroke-width="1" opacity="0.69"/>
+<g transform="translate(0.00,0.00) rotate(0.0000) scale(1.079572)">
+<path d="M88.39,-72.00 88.39,72.00" fill="none" stroke="#303A34" stroke-width="7.000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-150.88,-72.00 -150.88,72.00" fill="none" stroke="#303A34" stroke-width="7.000" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-31.24,0.00) rotate(0.0000) scale(1.000000)">
+
+<path d="M-211 -65 L-191 -77 Q-163 -84 -122 -81 L-74 -76 L66 -76 Q119 -85 156 -80 Q203 -76 211 -47 Q218 0 211 47 Q203 76 156 80 Q119 85 66 76 L-74 76 L-122 81 Q-163 84 -191 77 L-211 65 Q-218 0 -211 -65Z" stroke="#303A34" fill="#4D7059" stroke-width="4"/>
+<path d="M-188 -68 L-117 -70 L-69 -62 L71 -63 L103 -71 L168 -68 L193 -55 M-188 68 L-117 70 L-69 62 L71 63 L103 71 L168 68 L193 55" fill="none" stroke="#809B89" stroke-width="5"/>
+<path d="M-213 -12 H211 V12 H-213Z" fill="#FAF9F6"/>
+<path d="M-212 18 H210" fill="none" stroke="#FAF9F6" stroke-width="5"/>
+<path d="M-148 -42 Q-128 -66 -65 -69 L44 -68 Q83 -66 111 -49 Q131 0 111 49 Q83 66 44 68 L-65 69 Q-128 66 -148 42 Q-157 0 -148 -42Z" fill="#303A34" stroke="#809B89" stroke-width="4"/>
+<path d="M-135 -40 L-80 -47 L-80 47 L-135 40 Q-148 0 -135 -40Z" fill="#809B89"/>
+<path d="M-118 -40 L-96 -47 L-115 42 L-129 40Z" fill="#DFE3DC" opacity=".55"/>
+<path d="M-78 -44 Q-28 -54 21 -46 Q37 0 21 46 Q-28 54 -78 44 Q-90 0 -78 -44Z" fill="#4D7059"/>
+<path d="M-85 -12 H28 V12 H-85Z M-84 16 H26 V21 H-84Z" fill="#FAF9F6"/>
+<path d="M37 -47 L95 -46 Q115 -4 95 46 L37 47 Q50 0 37 -47Z" fill="#809B89"/>
+<path d="M70 -46 L88 -46 L59 47 L41 47Z" fill="#DFE3DC" opacity=".65"/>
+<path d="M-93 -58 L-58 -63 L-19 -63 L-20 -56 L-69 -53Z M-8 -63 L35 -62 L65 -54 L-8 -55Z M-93 58 L-58 63 L-19 63 L-20 56 L-69 53Z M-8 63 L35 62 L65 54 L-8 55Z" fill="#809B89"/>
+<path d="M155 -69 Q192 -67 199 -38 L177 -41Z M155 69 Q192 67 199 38 L177 41Z" fill="#FAF9F6"/>
+<path d="M-203 -65 L-189 -57 L-189 -32 L-204 -30Z M-203 65 L-189 57 L-189 32 L-204 30Z" fill="#B5825B"/>
+<path d="M-202 -74 L-195 -74 L-195 74 L-202 74Z" fill="#303A34" stroke="#FAF9F6" stroke-width="2"/>
+<path d="M135 -47 L150 -47 L168 -30 L136 -30Z M135 47 L150 47 L168 30 L136 30Z" fill="#303A34"/>
+<path d="M190 -22 Q202 0 190 22" fill="none" stroke="#303A34" stroke-width="5"/>
+</g>
+<g transform="translate(88.39,-74.00) rotate(7.2258) scale(1.000000)">
+<rect x="-31" y="-10" width="62" height="20" rx="4" stroke="#FAF9F6" stroke-width="2" fill="#303A34"/><path d="M-25.00,0.00 25.00,0.00" fill="none" stroke="#809B89" stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(88.39,74.00) rotate(7.2258) scale(1.000000)">
+<rect x="-31" y="-10" width="62" height="20" rx="4" stroke="#FAF9F6" stroke-width="2" fill="#303A34"/><path d="M-25.00,0.00 25.00,0.00" fill="none" stroke="#809B89" stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-150.88,-74.00) rotate(0.0000) scale(1.000000)">
+<rect x="-31" y="-10" width="62" height="20" rx="4" stroke="#FAF9F6" stroke-width="2" fill="#303A34"/><path d="M-25.00,0.00 25.00,0.00" fill="none" stroke="#809B89" stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-150.88,74.00) rotate(0.0000) scale(1.000000)">
+<rect x="-31" y="-10" width="62" height="20" rx="4" stroke="#FAF9F6" stroke-width="2" fill="#303A34"/><path d="M-25.00,0.00 25.00,0.00" fill="none" stroke="#809B89" stroke-width="2.000" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M236.00,-0.00 235.99,-1.77 235.97,-3.54 235.94,-5.30 235.89,-7.07 235.83,-8.84 235.76,-10.61 235.68,-12.37 235.58,-14.14 235.46,-15.90 235.34,-17.67 235.20,-19.43 235.05,-21.19 234.88,-22.95 234.70,-24.71 234.51,-26.47 234.31,-28.23 234.09,-29.98 233.86,-31.73 233.61,-33.49 233.35,-35.23 233.08,-36.98 232.80,-38.73 232.50,-40.47 232.19,-42.21 231.87,-43.95 231.54,-45.69 231.19,-47.42 230.82,-49.15 230.45,-50.88 230.06,-52.61 229.66,-54.33 229.25,-56.05 228.82,-57.76 228.38,-59.48 227.93,-61.19 227.47,-62.89 226.99,-64.59 226.50,-66.29 225.99,-67.99 225.48,-69.68 224.95,-71.37 224.41,-73.05 223.86,-74.73 223.29,-76.41 222.71,-78.08 222.12,-79.74 221.52,-81.41" fill="none" stroke="#303A34" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0.00,0.00 353.00,-0.00" fill="none" stroke="#FAF9F6" stroke-width="14.000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0.00,0.00 353.00,-0.00" fill="none" stroke="#B5825B" stroke-width="8.000" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12"/>
+<polygon points="382.00,-0.00 344.00,14.00 344.00,-14.00" fill="#B5825B" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M0.00,0.00 331.33,-121.76" fill="none" stroke="#FAF9F6" stroke-width="14.000" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0.00,0.00 331.33,-121.76" fill="none" stroke="#4D7059" stroke-width="8.000" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="358.55,-131.77 327.72,-105.52 318.06,-131.80" fill="#4D7059" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="0.00" cy="0.00" r="12" fill="#FAF9F6" stroke="#303A34" stroke-width="4"/>
+<circle cx="0.00" cy="0.00" r="5" fill="#303A34" stroke="none" stroke-width="0"/>
+<g transform="translate(289.45,-51.50) rotate(15.0000) scale(0.880000)">
+<path d="M-14 25 L-6 -10 C-3 -27 17 -27 14 -13 C13 -7 7 -5 0 -5
+    C17 -6 12 15 0 15 C-5 15 -8 12 -9 8" fill="none" stroke="#303A34" stroke-width="4.3" stroke-linecap="round"/></g>
+</g>
+</svg>

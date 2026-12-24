@@ -1,0 +1,1 @@
+<script setup lang="ts">import {useLocale} from '../composables/useLocale';const {t}=useLocale()</script><template><div class="hero"><div class="eyebrow">404</div><h1>{{t({en:'Page not found.',zh:'页面不存在。'})}}</h1><RouterLink to="/">{{t({en:'Back to home →',zh:'返回主页 →'})}}</RouterLink></div></template>

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite-ssg-temp/
+
+# Private source material (used only to extract site content)
+*.docx
+
+# Local source assets
+/6364 12 2x8 Profile Photo.jpg
+/koishi-fumo-riding-f110.jpg
+/Mu_Xie_CV.pdf
+/roboracer-svgp-method.svg
+
+# Windows metadata
+*:Zone.Identifier
+
+/FIGURE_SOURCES.md 
+/hybrid-l2o-card.svg
+/hybrid-l2o-card-v8.svg
