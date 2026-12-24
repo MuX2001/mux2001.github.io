@@ -102,6 +102,10 @@ export const acts: Act[] = [
     notes: [
       { en: 'How often did anyone listen to the predictor?', zh: '预测器说了那么多，到底有几次听了它的？' },
       { en: 'Solver → network → solver. The network is the filling.', zh: '求解器 → 网络 → 求解器。网络是夹心。' },
+      {
+        en: '**That Time I Got Reincarnated in Another World, Proved P\u00a0=\u00a0NP, and Still Lost to a Warm Start**\n\nThe algorithm runs in polynomial time. Unfortunately, the polynomial is *n*⁴⁷.',
+        zh: '**《关于我转生异世界证明了 P\u00a0=\u00a0NP，回来却还是跑不过上一帧的自己这件事》**\n\n算法确实是多项式时间的。可惜这个多项式是 *n*⁴⁷。',
+      },
     ],
   },
   {
